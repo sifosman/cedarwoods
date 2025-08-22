@@ -1,0 +1,75 @@
+[
+  {
+    "id": "1",
+    "title": "Elegant Family Home in Newlands",
+    "location": "Newlands, Cape Town",
+    "price": "R 8,500,000",
+    "priceRaw": 8500000,
+    "beds": 4,
+    "baths": 3,
+    "sqft": 320,
+    "description": "Nestled in the heart of leafy Newlands, this elegant family home offers a perfect blend of classic charm and modern convenience. Spacious living areas, a gourmet kitchen, and a beautifully landscaped garden with a pool make this property an entertainer's dream.",
+    "features": ["Mountain Views", "Swimming Pool", "Gourmet Kitchen", "Landscaped Garden", "Secure Parking"],
+    "images": [
+      "/placeholder.svg?height=600&width=900",
+      "/placeholder.svg?height=600&width=900",
+      "/placeholder.svg?height=600&width=900"
+    ],
+    "agent": {
+      "name": "Karen Hermans",
+      "phone": "+27 82 123 4567",
+      "email": "karen@cedarwoodsrealty.co.za",
+      "imageUrl": "/placeholder.svg?height=100&width=100"
+    },
+    "tag": "Featured",
+    "status": "For Sale",
+    "type": "House",
+    "dateAdded": "2025-05-10"
+  },
+  {
+    "id": "2",
+    "title": "Charming Cottage in Kenilworth",
+    "location": "Kenilworth, Cape Town",
+    "price": "R 5,250,000",
+    "priceRaw": 5250000,
+    "beds": 3,
+    "baths": 2,
+    "sqft": 180,
+    "description": "A delightful cottage exuding charm and character, located in the sought-after Kenilworth area. Perfect for young families or those looking to downsize without compromising on style.",
+    "features": ["Original Fireplace", "Private Garden", "Close to Parks"],
+    "images": ["/placeholder.svg?height=600&width=900"],
+    "agent": {
+      "name": "Karen Hermans",
+      "phone": "+27 82 123 4567",
+      "email": "karen@cedarwoodsrealty.co.za",
+      "imageUrl": "/placeholder.svg?height=100&width=100"
+    },
+    "tag": "New Listing",
+    "status": "For Sale",
+    "type": "House",
+    "dateAdded": "2025-06-01"
+  },
+  {
+    "id": "3",
+    "title": "Modern Apartment in Claremont",
+    "location": "Claremont, Cape Town",
+    "price": "R 3,800,000",
+    "priceRaw": 3800000,
+    "beds": 2,
+    "baths": 2,
+    "sqft": 120,
+    "description": "Sleek and stylish modern apartment in a prime Claremont location. Offers contemporary living with excellent amenities and convenient access to shopping and transport.",
+    "features": ["Balcony with Views", "Secure Complex", "Gym Access"],
+    "images": ["/placeholder.svg?height=600&width=900"],
+    "agent": {
+      "name": "Karen Hermans",
+      "phone": "+27 82 123 4567",
+      "email": "karen@cedarwoodsrealty.co.za",
+      "imageUrl": "/placeholder.svg?height=100&width=100"
+    },
+    "tag": "Great Value",
+    "status": "For Sale",
+    "type": "Apartment",
+    "dateAdded": "2025-05-20"
+  }
+]
